@@ -1,0 +1,6 @@
+
+VERSION = "V5.2.0"
+
+_PLATFORM_TAG = "For Windows"
+
+VERSION_DISPLAY = f"{VERSION} {_PLATFORM_TAG}"
